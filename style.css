@@ -1135,7 +1135,7 @@
     border-radius:50%; display:flex; 
     align-items:center; 
     justify-content:center; 
-    transition:background .2s;
+    transition:background .3s;
   }
 
   .social-row a:hover{

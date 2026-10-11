@@ -1,4 +1,4 @@
-  // ---- Theme toggle ----
+  // -- Theme toggle ----
   const root = document.body;
   const themeToggle = document.getElementById('themeToggle');
   const themeIcon = document.getElementById('themeIcon');
