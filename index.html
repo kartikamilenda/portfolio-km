@@ -1,365 +1,690 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Kartika Milenda - Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
-<body>
 
-<nav>
-  <div class="nav-logo">Kartika Milenda</div>
-  <ul class="nav-links">
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#education">Education</a></li>
-  </ul>
-</nav>
+<body data-theme="light">
+<div class="grid-bg"></div>
 
-<!-- Slide 1 -->
-<div class="hero">
-  <div class="hero-left">
-    <div class="hero-label">Portfolio</div>
-    <h1 class="hero-name">Kartika<br><em>Milenda</em></h1>
-    <p class="hero-title">Bandung, West Java · Indonesia</p>
-    <div class="role-badges">
-      <span class="badge">IT System Analyst</span>
-      <span class="badge">IT Business Analyst</span>
-      <span class="badge">IT Project Management Office</span>
-    </div>
-  </div>
-  <div class="hero-right">
-    <p class="hero-summary">
-      A results-driven professional with 2+ years of experience translating business needs into structured solutions. Skilled at bridging communication between stakeholders and technical teams, managing project documentation, and driving process improvements across complex, multi-team environments.
-    </p>
-    <div class="hero-contacts">
-      <div class="contact-item">
-        <span class="contact-icon">✉</span>
-        kartikamilenda202@gmail.com
-      </div>
-      <div class="contact-item">
-        <span class="contact-icon">✆</span>
-        +62 812 2460 1286
-      </div>
-      <div class="contact-item">
-        <span class="contact-icon">◎</span>
-        Bandung, West Java, Indonesia
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-header">
-    <span class="section-num">01</span>
-    <h2 class="section-title">Featured Projects</h2>
-  </div>
-
-  <div class="projects-grid">
-
-    <div class="project-card">
-      <div class="project-tag">Industry · Manufacturing</div>
-      <h3 class="project-name">Manufacture System</h3>
-      <div class="project-role">System Analyst · PT Arkamaya</div>
-      <div class="highlights">
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Mapped and modeled end-to-end production workflows, identifying process gaps and aligning system behavior with operational needs.
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Facilitated cross-functional discussions between production teams and developers to validate requirements and sign off on deliverables.
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Maintained structured project documentation and tracked milestones throughout the delivery lifecycle.
-        </div>
-      </div>
-      <div class="project-tags">
-        <span class="tag">Requirement Gathering & Analyst</span>
-        <span class="tag">Process Mapping & Modeling</span>
-        <span class="tag">Project Documentation</span>
-        <span class="tag">UAT</span>
-        <span class="tag">Stakeholder Management</span>
-        <span class="tag">System Implementation & Support</span>
-        <span class="tag">Agile & Waterfall</span>
-      </div>
+<header>
+  <nav class="wrap">
+    <div class="logo">
+    <span style="color: var(--muted)">&lt;</span>
+    <span style="color: var(--muted)">/</span>
+    <span style="color: var(--muted)">&gt;</span>
     </div>
 
-    <div class="project-card">
-      <div class="project-tag">Industry · Finance</div>
-      <h3 class="project-name">Finance System</h3>
-      <div class="project-role">System Analyst · PT Arkamaya</div>
-      <div class="highlights">
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Gathered and structured business requirements from finance stakeholders, ensuring full traceability from need to implementation.
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Conducted gap analysis between existing processes and target system capabilities to guide solution design.
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Coordinated acceptance testing cycles and documented outcomes to support successful project sign-off with clients.
-        </div>
-      </div>
-      <div class="project-tags">
-        <span class="tag">Requirement Gathering & Analysis </span>
-        <span class="tag">Gap Analysis</span>
-        <span class="tag">Software Requirement specifications</span>
-        <span class="tag">Functional Requirement specifications</span>
-        <span class="tag">Technical Requirement specifications</span>
-        <span class="tag">Waterfall</span>
-      </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#hero">About</a>
+      <a href="#experience">Work</a>
+      <a href="#work">Project</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
     </div>
 
-    <div class="project-card">
-      <div class="project-tag">Industry · Logistics</div>
-      <h3 class="project-name">Warehouse System</h3>
-      <div class="project-role">System Analyst · PT Arkamaya</div>
-      <div class="highlights">
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Analyzed inventory and logistics workflows to identify inefficiencies and define system improvement opportunities.
+    <div class="nav-right">
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+        <svg id="themeIcon" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+      </button>
+      <a href="cv.pdf" target="_blank" class="btn btn-ghost">Download Resume</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+
+    <!-- LEFT : INTRODUCTION -->
+    <div class="hero-content">
+      <span class="eyebrow">
+        Business Analysis · Systems Analysis · Data Analytics
+      </span>
+      <h1>
+       I’m an <em>Analyst</em>
+      </h1>
+
+      <p class="hero-description">
+        I bridge business needs, systems, and data to solve problems,
+          improve processes, and build practical technology solutions.
+      </p>
+
+      <div class="hero-meta">
+
+        <div class="meta-item">
+          <svg viewBox="0 0 24 24"
+               fill="none"
+               stroke="currentColor"
+               stroke-width="2"
+               stroke-linecap="round"
+               stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+
+          <span>Indonesia</span>
         </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Produced structured documentation that accelerated client delivery timelines and reduced revision cycles.
+
+        <div class="meta-item availability">
+          <span class="status-dot"></span>
+          <span>Available for work</span>
         </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">◆</span>
-          Monitored project progress against scope and schedule, proactively escalating risks to ensure on-time delivery.
-        </div>
+
       </div>
-      <div class="project-tags">
-        <span class="tag">Warehouse Process Flow</span>
-        <span class="tag">Inventory Management</span>
-        <span class="tag">API Documentation</span>
-        <span class="tag">System Integration</span>
-        <span class="tag">UAT & Implementation</span>
+
+      <div class="hero-ctas">
+        <a href="#contact" class="hire-btn">
+          HIRE ME
+          <span>→</span>
+        </a>
       </div>
+
     </div>
 
-  </div>
 
-  <!-- COMPETENCY STRIP -->
-  <div class="competency-strip">
-    <div class="competency-item">
-      <span class="competency-icon">🔍</span>
-      <div class="competency-text">
-        <div class="competency-label">Analysis</div>
-        <div class="competency-desc">Turning ambiguous business needs into structured, actionable requirements</div>
-      </div>
-      <div class="highlights">
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Conduct stakeholder interviews & requirement workshops
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Define BRD, FRD, and user stories with clear acceptance criteria
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Identify risks, gaps, and dependencies early
-        </div>
-      </div>
-    </div>
-    <div class="competency-item">
-      <span class="competency-icon">🤝</span>
-      <div class="competency-text">
-        <div class="competency-label">Facilitation</div>
-        <div class="competency-desc">Bridging business, technical teams, and end-users across the SDLC</div>
-      </div>
-      <div class="highlights">
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Lead cross-functional discussions and alignment sessions
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Translate business language into technical understanding
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Manage expectations, priorities, and change requests
-        </div>
-      </div>
-    </div>
-    <div class="competency-item">
-      <span class="competency-icon">📋</span>
-      <div class="competency-text">
-        <div class="competency-label">Delivery</div>
-        <div class="competency-desc">Ensuring smooth delivery through structured documentation & execution</div>
-      </div>
-      <div class="highlights">
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Maintain end-to-end documentation (BRD, UAT, process flows)
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Coordinate UAT and ensure business validation
-        </div>
-        <div class="highlight-item">
-          <span class="highlight-icon">-</span>
-          Track progress, issues, and milestones across SDLC
-        </div>
-      </div>
-    </div>
-  </div>
+    <!-- RIGHT : NETWORK CANVAS -->
+    <div class="node-canvas-wrap">
 
-</section>
+      <canvas id="nodeCanvas"></canvas>
 
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-header">
-    <span class="section-num">02</span>
-    <h2 class="section-title">Work Experience</h2>
-  </div>
+      <span class="canvas-label">
+        system.map() — live render
+      </span>
 
-  <div class="exp-item">
-    <div class="exp-meta">
-      <div class="exp-period">Nov 2023 – Dec 2025</div>
-      <div class="exp-company">PT Arkamaya</div>
-      <div class="exp-loc">Bandung, West Java</div>
     </div>
-    <div class="exp-content">
-      <div class="exp-role">System Analyst</div>
-      <ul class="exp-bullets">
-        <li>Drove requirements discovery sessions with business and technical stakeholders, converting insights into structured functional specifications.</li>
-        <li>Modeled business processes and system workflows using BPMN, flowcharts, and UML to support design and development phases.</li>
-        <li>Owned end-to-end project documentation — from SRS, ERD and design specs through test plans and UAT reports — ensuring accuracy across all SDLC stages.</li>
-        <li>Streamlined the documentation workflow, cutting client delivery time by 25% without sacrificing quality or completeness.</li>
-        <li>Planned and facilitated UAT with clients, managing test execution, issue tracking, and outcome reporting.</li>
-        <li>Served as the central liaison between business units and engineering, ensuring requirements stayed aligned with objectives throughout delivery.</li>
-        <li>Ran regular stakeholder syncs to communicate progress, surface blockers, and keep all parties aligned on scope and timelines.</li>
-      </ul>
-    </div>
-  </div>
 
-  <div class="exp-item">
-    <div class="exp-meta">
-      <div class="exp-period">Jul 2022 – Oct 2022</div>
-      <div class="exp-company">PT Neuronworks Indonesia</div>
-      <div class="exp-loc">Bandung, West Java</div>
-    </div>
-    <div class="exp-content">
-      <div class="exp-role">IT Account Manager Intern</div>
-      <ul class="exp-bullets">
-        <li>Delivered a full suite of project documentation across 3 concurrent projects — SRS, SDD, UAT plans, API docs, and user manuals — achieving 100% on-time completion.</li>
-        <li>Produced meeting minutes for all vendor and client interactions, creating reliable records that kept 2–3 weekly meetings aligned and actionable.</li>
-        <li>Improved document turnaround speed by 20% through process standardization and proactive preparation.</li>
-        <li>Organized weekly coordination meetings between vendor and client teams, ensuring transparent progress visibility and timely feedback loops.</li>
-        <li>Monitored development adherence to agreed scope and schedule, maintaining 100% on-track delivery through proactive stakeholder communication.</li>
-      </ul>
-    </div>
   </div>
 </section>
 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-header">
-    <span class="section-num">03</span>
-    <h2 class="section-title">Core Skills</h2>
-  </div>
-  <div class="skills-grid">
-    <div class="skill-group">
-      <div class="skill-group-title">Business & Systems</div>
-      <ul class="skill-list">
-        <li>Requirements Gathering</li>
-        <li>Business Process Analysis</li>
-        <li>Gap Analysis</li>
-        <li>Functional Specs (SRS/BRD/FSD/FRD/TSD)</li>
-        <li>System Analysis & Design</li>
-      </ul>
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-pill">Experience</span>
+        <h2>Here is a quick summary of my most recent experiences:</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <div class="tl-org">PT Arkamaya</div>
+                <div class="tl-role">System Analyst — Manufacturing &amp; Warehouse Management</div>
+              </div>
+              <span class="tl-date mono">Nov 2023 — Dec 2025</span>
+            </div>
+            <ul>
+              <li>Mapped and modeled end-to-end production workflows, identifying process gaps and aligning system behavior with operational needs.</li>
+              <li>Facilitated cross-functional discussions between production teams and developers to validate requirements and sign off on deliverables</li>
+              <li>Maintained structured project documentation and tracked milestones throughout the delivery lifecycle</li>
+              <li>Supported system integration testing and go-live rollout across multiple sites.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div>
+                <div class="tl-org">PT Neuronworks Indonesia</div>
+                <div class="tl-role">IT Account Manager Intern</div>
+              </div>
+              <span class="tl-date mono">Jul 2022 — Oct 2022</span>
+            </div>
+            <ul>
+              <li>Delivered a full suite of project documentation across 3 concurrent projects — SRS, SDD, UAT plans, API docs, and user manuals — achieving 100% on-time completion.</li>
+              <li>Produced meeting minutes for all vendor and client interactions, creating reliable records that kept 2–3 weekly meetings aligned and actionable.</li>
+              <li>Monitored development adherence to agreed scope and schedule, maintaining 100% on-track delivery through proactive stakeholder communication.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="skill-group">
-      <div class="skill-group-title">Project & PMO</div>
-      <ul class="skill-list">
-        <li>Project Documentation</li>
-        <li>Milestone & Risk Tracking</li>
-        <li>Stakeholder Communication</li>
-        <li>UAT Planning & Facilitation</li>
-        <li>Meeting Facilitation</li>
-      </ul>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag-pill">Skills</span>
+        <h2>Core capabilities, tools and technologies:</h2>
+      </div>
+
+      <div class="controls">
+        <section class = carousel>
+          <div class="carousel-container">
+            <div class="carousel-slide active">
+              <div class="carousel-item">Business & Analysis</div>
+
+              <div class="chip-skills">
+
+                <div class="one-class">
+                  <img src="asset/bs/Business-process-analysis.png" class="skill-icon">
+                  <span class="chip">Business Process Analysis</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/requirements-gathering.png" class="skill-icon">
+                  <span class="chip">Requirements Gathering</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/system-design.png" class="skill-icon">
+                  <span class="chip">System Design</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/gaps-analysis.png" class="skill-icon">
+                  <span class="chip">Gap Analysis</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/fs.png" class="skill-icon">
+                  <span class="chip">Functional Specification</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/diagram.png" class="skill-icon">
+                  <span class="chip">UML &amp; BPMN</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/use-case-modeling.png" class="skill-icon">
+                  <span class="chip">Use Case Modeling</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/stakeholder.png" class="skill-icon">
+                  <span class="chip">Stakeholder Management</span> 
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/process-improvement.png" class="skill-icon">
+                  <span class="chip">Process Improvement</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/bs/design-database.png" class="skill-icon">
+                  <span class="chip">Database Design</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+
+              <div class="carousel-slide">
+              <div class="carousel-item">Development Tools</div>
+              <div class="chip-skills">
+                <div class="one-class">
+                  <img src="asset/tools/js.png" class="skill-icon">
+                  <span class="chip">JavaScript</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/typescript.png" class="skill-icon">
+                  <span class="chip">TypeScript</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/python.png" class="skill-icon">
+                  <span class="chip">Python</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/java.png" class="skill-icon">
+                  <span class="chip">Java</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/document.png" class="skill-icon">
+                  <span class="chip">Vue Js</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/programing.png" class="skill-icon">
+                  <span class="chip">Node Js</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/social.png" class="skill-icon">
+                  <span class="chip">Docker</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/Git.png" class="skill-icon">
+                  <span class="chip">Git</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/postman.png" class="skill-icon">
+                  <span class="chip">Postman</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/tools/figma.png" class="skill-icon">
+                  <span class="chip">Figma</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+             <div class="carousel-slide">
+              <div class="carousel-item">Data &amp; Analytics</div>
+              <div class="chip-skills">
+                <div class="one-class">
+                  <img src="asset/data-tools/python.png" class="skill-icon">
+                  <span class="chip">Python</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/excel.png" class="skill-icon">
+                  <span class="chip">Excel</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/mssql.png" class="skill-icon">
+                  <span class="chip">MSSQL</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/power-bi.jpeg" class="skill-icon">
+                  <span class="chip">Power BI</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/tableu.png" class="skill-icon">
+                  <span class="chip">Tableau</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/looker.jpg" class="skill-icon">
+                  <span class="chip">Looker</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/data-cleaning.png" class="skill-icon">
+                  <span class="chip">Data Cleaning</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/data-tools/exploration.png" class="skill-icon">
+                  <span class="chip">Data Visualization</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+             <div class="carousel-slide">
+              <div class="carousel-item"> Cloud &amp; Architecture</div>
+              <div class="chip-skills">
+                <div class="one-class">
+                  <img src="asset/architecture/api.png" class="skill-icon">
+                  <span class="chip">API Design</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/architecture/city-building.png" class="skill-icon">
+                  <span class="chip">Enterprise Architecture</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/architecture/microservice.png" class="skill-icon">
+                  <span class="chip">Microservices</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/architecture/system-integration.png" class="skill-icon">
+                  <span class="chip">System Integration</span>
+                </div>
+
+                <div class="one-class">
+                  <img src="asset/architecture/upload.png" class="skill-icon">
+                  <span class="chip">Database Design</span>
+                </div>
+              </div>
+            </div>
+             
+          </div>
+
+        <!-- Carousel Controls -->
+        <div class="carousel-controls">
+
+          <button class="carousel-prev" type="button" aria-label="Previous">
+            ←
+          </button>
+
+          <div class="carousel-dots">
+            <button class="carousel-dot active" aria-label="Business & Analysis" type="button"></button>
+            <button class="carousel-dot" aria-label="Development Tools" type="button"></button>
+            <button class="carousel-dot" aria-label="Data & Analytics" type="button"></button>
+            <button class="carousel-dot" aria-label="Cloud & Architecture" type="button"></button>
+          </div>
+
+          <button class="carousel-next" type="button" aria-label="Next">
+            →
+          </button>
+
+        </div>
+
+      </div>
     </div>
-    <div class="skill-group">
-      <div class="skill-group-title">Modeling & Tools</div>
-      <ul class="skill-list">
-        <li>UML · BPMN · Flowcharts</li>
-        <li>JIRA · TRELLO</li>
-        <li>Draw.io  · SAP PowerDesigner</li>
-        <li>Figma</li>
-        <li>Postman</li>
-        <li>Microsoft 365</li>
-      </ul>
+  </section>
+
+<!-- WORK / PROJECTS -->
+<section id="work">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <span class="tag-pill">Work</span>
+      <h2>Case studies &amp; project work</h2>
     </div>
-    <div class="skill-group">
-      <div class="skill-group-title">Technical & Method</div>
-      <ul class="skill-list">
-        <li>Agile · SCRUM</li>
-        <li>SDLC · Waterfall</li>
-        <li>Python · SQL</li>
-        <li>API Analysis</li>
-        <li>English (Professional)</li>
-      </ul>
+
+    <!-- WORK FILTER -->
+    <div class="filters work-filters reveal">
+      <button class="filter-btn active" data-work-filter="all">
+        All
+      </button>
+      <button class="filter-btn" data-work-filter="data-analyst">
+        Data Analyst
+      </button>
+      <button class="filter-btn" data-work-filter="development">
+        Web Development
+      </button>
+      <button class="filter-btn" data-work-filter="system-analysis">
+        Research
+      </button>
     </div>
+
+
+    <!-- WORK GRID -->
+    <div class="work-grid" id="workGrid">
+      <!-- PROJECT 1 -->
+      <div class="work-card show reveal" data-work-cat="data-analyst">
+        <span class="cat">Data Analyst</span>
+        <h3>
+          <a href="https://github.com/kartikamilenda/books-analyst" target="_blank" rel="noopener noreferrer">
+            Book Market &amp; Customer Insights
+          </a>
+        </h3>
+        <p>
+          Analyzed book performance, customer engagement, ratings,
+          genres, and author trends to identify patterns and provide
+          data-driven recommendations for product and marketing decisions.
+        </p>
+        <div class="chips">
+          <span class="chip">Python</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">Pandas</span>
+          <span class="chip">Data Analytics</span>
+        </div>
+      </div>
+
+
+      <!-- PROJECT 2 -->
+      <div class="work-card show reveal" data-work-cat="development">
+        <span class="cat">Web Development</span>
+        <h3>Construction Company Website</h3>
+        <p>
+          One-page website for a construction company,
+          showcasing their services, company information,
+          and completed projects.
+        </p>
+        <div class="chips">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+
+
+      <!-- PROJECT 3 -->
+      <div class="work-card show reveal" data-work-cat="development">
+        <span class="cat">Web Development</span>
+        <h3>Attendance System for Construction Company</h3>
+        <p>
+          A web-based system for tracking employee attendance
+          across construction sites.
+        </p>
+        <div class="chips">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
 <!-- EDUCATION -->
-<section id="education">
-  <div class="section-header">
-    <span class="section-num">04</span>
-    <h2 class="section-title">Education</h2>
-  </div>
-  <div class="edu-block">
-    <div>
-      <div class="edu-period">Aug 2019 – Aug 2023</div>
+<section id="education" style="background:var(--bg-alt);">
+
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag-pill">Education</span>
+      <h2>Education &amp; continuous learning</h2>
     </div>
-    <div>
-      <div class="edu-school">Bandung State Polytechnic</div>
-      <div class="edu-degree">Bachelor of Applied Science in Informatics</div>
-      <div class="edu-gpa">GPA: 3.57 / 4.0</div>
-      <div class="edu-courses">Relevant Coursework: Software Design Analysis · Information Systems · Software Engineering Project Management · Web Development · Data Science Application Development</div>
+
+
+    <!-- EDUCATION FILTER -->
+    <div class="filters education-filters reveal">
+      <button
+        class="filter-btn active"
+        data-education-filter="formal">
+        Formal Study
+      </button>
+      <button
+        class="filter-btn"
+        data-education-filter="coursework">
+        Online Coursework
+      </button>
+    </div>
+
+
+    <!-- FORMAL EDUCATION -->
+    <div
+      class="education-grid formal-grid"
+      id="formalEducation">
+      <!-- MASTER -->
+      <div
+        class="education-card formal-card show reveal"
+        data-education-cat="formal">
+        <span class="cat">Magister</span>
+        <h3>
+          Master of Information Systems and Technology
+        </h3>
+        <div class="edu-row">
+          <div class="edu-sub mono">
+            Bandung Institute of Technology |
+            Aug 2026 – Jan 2028
+          </div>
+          <p>
+            Thesis focus: IT architecture audit and redesign
+            for manufacturing, using Design Science Research
+            (DSR) methodology.
+          </p>
+        </div>
+
+      </div>
+
+
+      <!-- BACHELOR -->
+      <div
+        class="education-card formal-card show reveal"
+        data-education-cat="formal">
+        <span class="cat">
+          Bachelor of Applied Science
+        </span>
+        <h3>
+          Bachelor of Applied Science in Informatics
+        </h3>
+        <div class="edu-row">
+          <div class="edu-sub mono">
+            Bandung State Polytechnic |
+            Aug 2019 – Jul 2023
+          </div>
+          <p>
+            Undergraduate thesis focus:
+            Recommendation System for E-Commerce Platforms
+            using BERT and ELMo techniques.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- ONLINE COURSEWORK -->
+    <div
+      class="course-grid"
+      id="onlineCoursework">
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          Microsoft Power BI Data Analyst
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          Google Business Intelligence
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          Google Data Analytics
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          Microsoft Data Analyst
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          Google Project Management
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          AWS Cloud Solutions Architect
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          CBAP Exam Preparation
+        </h3>
+      </div>
+
+
+      <div
+        class="course-card"
+        data-education-cat="coursework">
+        <span class="course-provider">
+          Coursera
+        </span>
+        <h3>
+          Data Analytics and Visualization
+        </h3>
+      </div>
     </div>
   </div>
+
 </section>
 
-<section id="education">
-  <div class="section-header">
-    <span class="section-num">05</span>
-    <h2 class="section-title">Certifications & Achievements</h2>
-  </div>
-  <div class="edu-block">
-    <div>
-      <div class="edu-period">2022</div>
-      <div class="edu-period">Huawei HCIA-AI Certification </div>
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <span class="tag-pill">Get in Touch</span>
+        <h2>What’s next? Feel free to reach out to me if you're looking for a collaborator or just want to connect.</h2>
+      </div>
+
+      <div class="contact-card reveal">
+        <div class="contact-row">
+          <a href="mailto:kartikamilenda202@gmail.com" id="emailLink">kartikamilenda202@gmail.com</a>
+          <button class="copy-btn" data-copy="kartikamilenda202@gmail.com" aria-label="Copy email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          </button>
+        </div>
+        <div class="contact-row">
+          <a href="tel:+6281224601286" id="phoneLink">+62 812-2460-1286</a>
+          <button class="copy-btn" data-copy="+6281224601286" aria-label="Copy phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          </button>
+        </div>
+        <div class="social-row">
+          <a href="https://linkedin.com/in/kartikamilenda" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          <a href="https://github.com/kartikamilenda" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0
+  0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+        </div>
+      </div>
+
     </div>
-    <div>
-      <div class="edu-gpa">Demonstrated foundational knowledge in AI concepts, machine learning, and data processing</div>
-    </div>
-  </div>
-  <div class="edu-block">
-    <div>
-      <div class="edu-period">2022</div>
-      <div class="edu-period">Second Place, AI Track – Huawei ICT Competition </div>
-    </div>
-    <div>
-      <div class="edu-gpa">Competed nationally in AI problem-solving and system implementation</div>
-    </div>
-  </div>
-</section>
 
 <footer>
-  <div class="footer-name">Kartika Milenda +62 812 2460 1286</div>
-  <div class="footer-note">IT System Analyst · IT Business Analyst · IT PMO · 2026</div>
+  <div class="wrap">© 2026 Kartika Milenda | Portfolio</div>
 </footer>
+
+<div class="toast" id="toast">Copied to clipboard</div>
 
 </body>
 </html>
